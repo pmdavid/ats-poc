@@ -52,4 +52,10 @@ To initialize the environment and prepare the system for use, execute the follow
    npm run dev
 ```
 
+## Test application
 
+To run the tests (PhpUnit), execute the following command in your terminal:
+
+```bash
+   php artisan test
+```
