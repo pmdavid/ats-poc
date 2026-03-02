@@ -3,6 +3,7 @@
 namespace Tests\Unit;
 
 use App\Modules\JobApplication\Domain\Models\Application;
+use App\Modules\JobApplication\Domain\ValueObjects\AiScore;
 use PHPUnit\Framework\TestCase;
 
 class ApplicationTest extends TestCase
@@ -19,7 +20,9 @@ class ApplicationTest extends TestCase
     {
         $app = Application::create('John Doe', 'john@example.com', 'Backend', 'CV', 'Notes');
 
-        $app->updateWithEnrichmentData('Excellent candidate', 95);
+        $score = new AiScore(95);
+
+        $app->updateWithEnrichmentData('Excellent candidate', $score);
 
         $this->assertEquals(95, $app->getAiScore());
         $this->assertEquals('Excellent candidate', $app->getAiSummary());
