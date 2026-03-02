@@ -1,0 +1,30 @@
+[90m= [39m[34;4mApp\Modules\JobApplication\Infrastructure\Persistence\EloquentApplicationModel[39;24m {#5520
+    [34mid[39m: "[32mc425159d-098e-4955-8790-d0b27d32aa81[39m",
+    [34mfull_name[39m: "[32mAda Lovelace[39m",
+    [34memail[39m: "[32mada@first-programmer.com[39m",
+    [34mposition[39m: "[32mBackend Developer[39m",
+    [34mcv_text[39m: "[32mI am the first programmer in history. I love logic and clean architecture.[39m",
+    [34mnotes[39m: "[32mTesting the new Modules structure.[39m",
+    [34mstatus[39m: "[32mreceived[39m",
+    [34mai_summary[39m: [36mnull[39m,
+    [34mai_score[39m: [36mnull[39m,
+    [34mapplied_at[39m: "[32m2026-02-25 21:22:38[39m",
+    [34mcreated_at[39m: "[32m2026-02-25 21:22:38[39m",
+    [34mupdated_at[39m: "[32m2026-02-25 21:22:38[39m",
+  }
+
+[90m= [39m[34;4mApp\Modules\JobApplication\Infrastructure\Persistence\EloquentApplicationModel[39;24m {#5532
+    [34mid[39m: "[32mc425159d-098e-4955-8790-d0b27d32aa81[39m",
+    [34mfull_name[39m: "[32mAda Lovelace[39m",
+    [34memail[39m: "[32mada@first-programmer.com[39m",
+    [34mposition[39m: "[32mBackend Developer[39m",
+    [34mcv_text[39m: "[32mI am the first programmer in history. I love logic and clean architecture.[39m",
+    [34mnotes[39m: "[32mTesting the new Modules structure.[39m",
+    [34mstatus[39m: "[32mreceived[39m",
+    [34mai_summary[39m: [36mnull[39m,
+    [34mai_score[39m: [36mnull[39m,
+    [34mapplied_at[39m: "[32m2026-02-25 21:22:38[39m",
+    [34mcreated_at[39m: "[32m2026-02-25 21:22:38[39m",
+    [34mupdated_at[39m: "[32m2026-02-25 21:22:38[39m",
+  }
+
