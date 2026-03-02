@@ -10,5 +10,5 @@ interface ApplicationRepositoryInterface
 
     public function findById(string $id): ?Application;
 
-    public function search(?string $term, ?string $status): array;
+
 }

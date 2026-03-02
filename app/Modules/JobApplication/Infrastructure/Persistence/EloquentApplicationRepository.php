@@ -44,9 +44,4 @@ class EloquentApplicationRepository implements ApplicationRepositoryInterface
             aiScore: $eloquent->ai_score !== null ? new AiScore($eloquent->ai_score) : null
         );
     }
-
-    public function search(?string $term, ?string $status): array
-    {
-        return [];
-    }
 }
